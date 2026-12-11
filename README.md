@@ -1,39 +1,47 @@
-# Hi, I'm Omid 👋
+## Hi, I'm Omid 👋
 
-Electrical Engineering student at Shahid Beheshti University (SBU), focused on **Embedded Systems**, firmware development, and hardware-software integration. Also building clean, responsive interfaces on the web.
+Electrical Engineering student at **Shahid Beheshti University (SBU)**, specializing in **Embedded Systems**, **PCB & Power Electronics Design**, and **Robotics**. I focus on bare-metal/RTOS firmware development and hardware-software integration from schematic to production.
 
 ---
 
 ### 🔧 Tech Stack & Focus Areas
 
-**Embedded Systems & Hardware**
-* **Languages & Frameworks:** C, C++, ESP-IDF, FreeRTOS
-* **Hardware & MCUs:** ESP32, Sensor Interfacing (I2C / SPI / UART), Actuators
-* **Electronics & EDA:** Altium Designer, Proteus, Circuit Design, MATLAB
+**Embedded Firmware**
+* **Languages & Frameworks:** C, C++, Python, ESP-IDF, FreeRTOS
+* **MCUs & Interfaces:** ESP32, STM32 (CubeMX / CubeIDE), I2C, SPI, UART, CAN, PWM/Encoders
 
-**Frontend Development**
-* **Core:** JavaScript (ES6+), HTML5, CSS3
-* **Styling:** Tailwind CSS, Bootstrap
+**Hardware & Power Electronics**
+* **EDA & Simulation:** Altium Designer, SPICE, Proteus, MATLAB
+* **Design Focus:** 2-Layer High-Current PCBs, Power Distribution & Protection (Hot-Swap, TVS, MOSFET Switching), Sensor Integration
 
 **Tools & Workflow**
-* Git, GitHub, Linux, PlatformIO
+* Git, GitHub, Linux, PlatformIO *(Web: HTML5, CSS3, JavaScript, Tailwind)*
 
 ---
 
 ### 🚀 Currently Working On
-* Developing modular **ESP-IDF components & C drivers** for motion/distance sensors.
-* Building edge robotics / embedded architectures involving multi-controller communication.
+* Designing high-current power electronics PCBs (Dual-Battery Hot-Swap, Motor Drivers, Regulators, and BMS).
+* Developing modular, non-blocking C drivers for robotics sensors on ESP-IDF & STM32.
+* Building multi-controller robotics architectures (STM32 + ESP32 + Jetson).
+
+---
+
+| Project | Description | Status |
+| :--- | :--- | :--- |
+| **Dual-Battery Hot-Swap PCB** | 10A+ 2-layer power distribution board with MOSFET switching & TVS protection (Altium) | In Progress |
+| **Motor Driver / BMS** | Upcoming power electronics modules for robotics platforms | Planned |
 
 ---
 
 ### 📊 GitHub Activity
 
-<p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=HopeTailor&show_icons=true&theme=tokyonight" alt="Omid's GitHub Stats" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=HopeTailor&layout=compact&theme=tokyonight" alt="Top Langs" />
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=HopeTailor&show_icons=true&theme=tokyonight" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HopeTailor&layout=compact&theme=tokyonight" height="150" />
 </p>
 
 ---
 
-### 📬 Get in Touch
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:darziomid678@gmail.com)
+### 📫 Get in Touch
+
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:darziomid678@gmail.com)
