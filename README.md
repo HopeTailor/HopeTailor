@@ -26,6 +26,8 @@ Electrical Engineering student at **Shahid Beheshti University (SBU)**, speciali
 
 ---
 
+### ⚡ Featured Hardware
+
 | Project | Description | Status |
 | :--- | :--- | :--- |
 | **Dual-Battery Hot-Swap PCB** | 10A+ 2-layer power distribution board with MOSFET switching & TVS protection (Altium) | In Progress |
@@ -36,8 +38,8 @@ Electrical Engineering student at **Shahid Beheshti University (SBU)**, speciali
 ### 📊 GitHub Activity
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=HopeTailor&show_icons=true&theme=tokyonight" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HopeTailor&layout=compact&theme=tokyonight" height="150" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=HopeTailor&show_icons=true&theme=tokyonight" height="150" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=HopeTailor&layout=compact&theme=tokyonight" height="150" />
 </p>
 
 ---
@@ -45,3 +47,4 @@ Electrical Engineering student at **Shahid Beheshti University (SBU)**, speciali
 ### 📫 Get in Touch
 
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:darziomid678@gmail.com)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Hope_Tailor)
